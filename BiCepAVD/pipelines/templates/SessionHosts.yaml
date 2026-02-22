@@ -12,5 +12,6 @@ stages:
     parameters:
       azureResourceManagerConnection: $(azureResourceManagerConnection)
       location: 'westeurope'
-      resourceGroupName: 'rg-avd-pl-bicep-test'
+      resourceGroupName: 'E365-RG-AVD-WEU'
+
       subscriptionName: 'Visual Studio Enterprise Subscription – MPN'
